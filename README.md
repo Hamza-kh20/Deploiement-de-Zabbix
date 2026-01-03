@@ -22,12 +22,13 @@ Déploiement d'une infrastructure cloud de supervision centralisée sous AWS ave
 - ☁️ **VPC AWS** : 10.0.0.0/16 avec sous-réseau public
 
 ## 📁 Structure du Projet
+```
 Projet-Zabbix-AWS/
 ├── config/ # Fichiers de configuration
 ├── scripts/ # Scripts d'installation
 ├── documentation/ # Captures et schémas
 └──  README.md # Ce fichier
-
+```
 
 ## 🛠️ Installation Rapide
 
